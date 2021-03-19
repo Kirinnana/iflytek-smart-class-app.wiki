@@ -4,6 +4,8 @@
 - [桌面的使用](https://github.com/Kirinnana/iflytek-smart-class-app/wiki/%E6%A1%8C%E9%9D%A2%E7%9A%84%E4%BD%BF%E7%94%A8)
 - [使用学生账号关闭禁言](https://github.com/Kirinnana/iflytek-smart-class-app/wiki/%E4%BD%BF%E7%94%A8%E5%AD%A6%E7%94%9F%E8%B4%A6%E5%8F%B7%E5%85%B3%E9%97%AD%E7%8F%AD%E7%BA%A7%E7%A9%BA%E9%97%B4%E7%A6%81%E8%A8%80)
 ## 刷机建议
+## 华为hisuite（优先）
+  在电脑上安装华为hisuite,连上平板，点击右下系统恢复，按指引进行操作。`未证实`
 ### 解锁BL锁后刷机(推荐)
   在某宝上花钱解锁BL锁后，刷入第三方recovery(刷了之后也可以提取软件)，再进行线刷。<br>
 ### 短接后进行刷机
